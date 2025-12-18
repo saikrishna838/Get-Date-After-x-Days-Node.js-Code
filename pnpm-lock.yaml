@@ -1,0 +1,18 @@
+dependencies:
+  date-fns: 2.19.0
+  type: 2.7.3
+lockfileVersion: 5.2
+packages:
+  /date-fns/2.19.0:
+    dev: false
+    engines:
+      node: '>=0.11'
+    resolution:
+      integrity: sha512-X3bf2iTPgCAQp9wvjOQytnf5vO5rESYRXlPIVcgSbtT5OTScPcsf9eZU+B/YIkKAtYr5WeCii58BgATrNitlWg==
+  /type/2.7.3:
+    dev: false
+    resolution:
+      integrity: sha512-8j+1QmAbPvLZow5Qpi6NCaN8FB60p/6x8/vfNqOk/hC+HuvFZhL4+WfekuhQLiqFZXOgQdrs3B+XxEmCc6b3FQ==
+specifiers:
+  date-fns: 2.19.0
+  type: ^2.7.3
